@@ -1,0 +1,8 @@
+# Run from the source root with python -m pip install -r requirements.txt
+# Install matched torch and torchaudio builds for your device first.
+# For NumPy-only score replay, run python -m pip install -e . instead.
+# Supported Python versions and dependency ranges are defined in pyproject.toml.
+# Full runtime including Table 1 feature extraction and the Table 2/3 systems.
+# Windows checks used Python 3.10.15 and torch/torchaudio 2.7.0+cu128.
+# See protocol/windows-py310-cu128.txt and docs/assets.md for environment details.
+-e .[model,audio,features]

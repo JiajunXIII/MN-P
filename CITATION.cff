@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper if you use MN-P."
+title: "What Survives the Codec Shift: Pooled No-Vocals Residuals for Speech Deepfake Detection"
+type: software
+version: 0.2.2
+repository-code: "https://github.com/JiajunXIII/MN-P"
+authors:
+  - family-names: Xu
+    given-names: Jiajun
+  - family-names: Li
+    given-names: Menglu
+  - family-names: Zhang
+    given-names: Xiao-Ping
+url: "https://arxiv.org/abs/2609.33375"
+preferred-citation:
+  type: article
+  title: "What Survives the Codec Shift: Pooled No-Vocals Residuals for Speech Deepfake Detection"
+  authors:
+    - family-names: Xu
+      given-names: Jiajun
+    - family-names: Li
+      given-names: Menglu
+    - family-names: Zhang
+      given-names: Xiao-Ping
+  year: 2026
+  journal: "arXiv preprint arXiv:2609.33375"
+  url: "https://arxiv.org/abs/2609.33375"

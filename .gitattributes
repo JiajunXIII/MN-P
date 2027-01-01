@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.sha256 text eol=lf
+*.safetensors binary
+*.npz binary
+*.npy binary
